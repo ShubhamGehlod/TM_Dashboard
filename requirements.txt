@@ -1,0 +1,7 @@
+streamlit
+pymongo[srv]
+pandas
+plotly
+python-dotenv
+openpyxl
+
